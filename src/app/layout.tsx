@@ -35,9 +35,9 @@ export const metadata: Metadata = {
     siteName: "Bulbul Bahar - #1 SEO Specialist Bangladesh",
     images: [
       {
-        url: "/images/og-preview.png",
-        width: 1200,
-        height: 630,
+        url: "/images/seo-ecosystem-banner.jpg",
+        width: 1280,
+        height: 432,
         alt: "Bulbul Bahar - Best SEO Expert in Bangladesh",
       },
     ],
@@ -60,7 +60,8 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: "/images/logo.png",
+    apple: "/images/logo.png",
   },
 };
 

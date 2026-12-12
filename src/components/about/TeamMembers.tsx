@@ -26,7 +26,7 @@ const members: Member[] = [
     name: "Mehedi Menafa",
     role: "Head Of Consultant",
     image: "/images/about/mehedi-menafa.webp",
-    bio: "Mehedi Menafa Is a Successfull Freelancer in Bd, He is an Honorable Member of Presidium Comitee in E-CAB. He Provide Our Clients SEO Consultancy Service.",
+    bio: "Mehedi Menafa Is a Successful Freelancer in Bd, He is an Honorable Member of Presidium Committee in E-CAB. He Provide Our Clients SEO Consultancy Service.",
     links: {
       facebook: "https://www.facebook.com/mehedidamenafa",
       twitter: "https://twitter.com/mehedi_menafa",

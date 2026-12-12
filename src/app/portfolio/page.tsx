@@ -3,7 +3,7 @@ import PortfolioClient from "@/components/portfolio/PortfolioClient";
 import { projectsData } from "@/data/projects-data";
 
 export const metadata: Metadata = {
-  title: "Client Case Studies & SEO Portfolio | Bulbul Bahar",
+  title: "Client Case Studies & SEO Portfolio",
   description:
     "Explore 250+ verified SEO, E-Commerce, and web development client case studies delivered by Bulbul Bahar. Real #1 Google rankings, traffic metrics, and proven ROI.",
   openGraph: {

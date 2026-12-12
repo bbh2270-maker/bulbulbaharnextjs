@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -24,6 +25,12 @@ import { YoutubeIcon } from "@/components/ui/SocialIcons";
 import WorkTogether from "@/components/home/WorkTogether";
 import PageRating from "@/components/ui/PageRating";
 
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
+
 /* Layout notes
  * Every value below was measured from the live WordPress/Elementor page
  * (https://bulbulbahar.cloud) at 1366px width: 1140px container, Montserrat 800
@@ -40,7 +47,7 @@ const topServices = [
   {
     icon: BadgeDollarSign,
     title: "SEO Consultancy Service",
-    text: "Is the site not coming out in search? No visitors? Loading slowly?I know what to do! I am here to Give You the SEO Consultancy Service in Bd",
+    text: "Is the site not coming out in search? No visitors? Loading slowly? I know what to do! I am here to Give You the SEO Consultancy Service in Bd",
     href: "/contact",
   },
   {

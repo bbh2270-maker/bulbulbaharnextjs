@@ -22,7 +22,7 @@ import {
 } from "@/components/ui/SocialIcons";
 
 export const metadata: Metadata = {
-  title: "Contact | Feel Free to ask a Question - Bulbul Bahar",
+  title: "Contact | Feel Free to Ask a Question",
   description:
     "Contact us to Get your Service and get free quotes. We are ready to help you and always try to give you the best support. Knock us on Live Chat or email.",
   alternates: {

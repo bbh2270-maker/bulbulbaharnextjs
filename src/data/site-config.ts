@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Bulbul Bahar",
   title: "Best SEO Expert in Bangladesh | #1 SEO Specialist bd - Bulbul Bahar",
   description:
-    "Official website of Bulbul Bahar, the leading AI-driven SEO Specialist & Consultant in Bangladesh. Proven track record with 8+ years experience, 250+ happy clients, 300+ successful projects, Moz & HubSpot certified.",
+    "Hire Bulbul Bahar, the #1 AI-driven SEO Expert in Bangladesh. 8+ years experience, 250+ happy clients, 300+ projects, Moz & HubSpot certified SEO specialist.",
   url: "https://bulbulbahar.cloud",
   canonical: "https://bulbulbahar.cloud",
   author: {

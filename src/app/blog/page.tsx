@@ -5,7 +5,7 @@ import BlogArchiveClient from "@/components/blog/BlogArchiveClient";
 import HeadlineHighlight from "@/components/ui/HeadlineHighlight";
 
 export const metadata: Metadata = {
-  title: "SEO Bangla Blog & Guides | Bulbul Bahar",
+  title: "SEO Bangla Blog & Guides",
   description:
     "Read 45+ comprehensive guides, tips, and strategies on Search Engine Optimization, On-Page SEO, Off-Page SEO, YouTube ranking, and freelancing by Bulbul Bahar.",
   alternates: {

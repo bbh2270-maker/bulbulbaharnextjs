@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ShieldAlert, ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Refund Policy - Bulbul Bahar",
+  title: "Refund Policy",
   description: "Thank you for choosing our services. Please read this Refund Policy carefully before making any payment.",
   alternates: {
     canonical: "/refund-policy",

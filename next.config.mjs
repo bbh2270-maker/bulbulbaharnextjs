@@ -1,10 +1,18 @@
 /** @type {import('next').NextConfig} */
+const isStaticExport = process.env.STATIC_EXPORT === "1";
+
 const nextConfig = {
   reactStrictMode: true,
-  images: {
-    domains: ["bulbulbahar.cloud", "images.unsplash.com"],
-  },
-  async redirects() {
+  ...(isStaticExport ? { output: "export" } : {}),
+  images: isStaticExport
+    ? { unoptimized: true }
+    : {
+        domains: ["bulbulbahar.cloud", "images.unsplash.com"],
+      },
+  ...(isStaticExport
+    ? {}
+    : {
+        async redirects() {
     return [
       {
         source: "/about",
@@ -68,6 +76,7 @@ const nextConfig = {
       },
     ];
   },
+      }),
 };
 
 export default nextConfig;

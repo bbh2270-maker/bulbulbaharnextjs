@@ -3,6 +3,8 @@ import { siteConfig } from "@/data/site-config";
 import { blogData } from "@/data/blog-data";
 import { allServiceSlugs } from "@/data/services-data";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url || "https://bulbulbahar.com";
 

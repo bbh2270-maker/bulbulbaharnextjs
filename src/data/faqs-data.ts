@@ -5,14 +5,14 @@ export const faqsData: FAQItem[] = [
     id: "best-seo-expert",
     question: "Are You The Best SEO Expert in Bangladesh?",
     answer:
-      "Since 2014, I am working with SEO and trained people about affordable seo stategies and Successfully completed many seo Projects. Thats make me confident about Rank an website top in Goolgle and People call me now the best SEO Expert in bangladesh.iness.",
+      "Since 2014, I am working with SEO and trained people about affordable seo strategies and Successfully completed many seo Projects. Thats make me confident about Rank an website top in Google and People call me now the best SEO Expert in Bangladesh.",
     category: "General",
   },
   {
     id: "cost-seo-service-bd",
     question: "How much does SEO Service in Bd cost?",
     answer:
-      "The cost of SEO Service in Bd Depends on Keyword Competetion and How Much Time it May need to Rank. But The price includes a full range of services required for Rank in Google Top, including high-quality SEO Content Writting and prompt implementation of recommendations.",
+      "The cost of SEO Service in Bd Depends on Keyword Competition and How Much Time it May need to Rank. But The price includes a full range of services required for Rank in Google Top, including high-quality SEO Content Writing and prompt implementation of recommendations.",
     category: "Pricing",
   },
   {
@@ -26,7 +26,7 @@ export const faqsData: FAQItem[] = [
     id: "keyword-research-tools",
     question: "What tools do you use to conduct keyword Research?",
     answer:
-      "We Use Semrush and Ahrefs Keyword Explorer. These tools are given the best Keyword Metics and show actual competition. You can Buy Group Buy Seo tools from any froup buy company in bangladesh.",
+      "We Use Semrush and Ahrefs Keyword Explorer. These tools are given the best Keyword Metrics and show actual competition. You can Buy Group Buy Seo tools from any group buy company in bangladesh.",
     category: "Technical",
   },
   {
@@ -47,14 +47,14 @@ export const faqsData: FAQItem[] = [
     id: "cost-inclusion",
     question: "What is included in the Cost of SEO Service in BD?",
     answer:
-      "The cost of SEO service in Bd includes work on website and topic analysis, preparation of optimization recommendations and their implementation, management and an report in Google Search Console.\n\nKey Terms:\n✅ SEO Checklist 2021\n✅ Competetor Analysis\n✅ Keyword Research\n✅ Content Writting\n✅ On-Page SEO\n✅ Technical SEO\n✅ Off-Page SEO\n✅ Complete SEO Audit & Analysis\n✅ Social Media Marketing\n✅ Youtube Marketing",
+      "The cost of SEO service in Bd includes work on website and topic analysis, preparation of optimization recommendations and their implementation, management and an report in Google Search Console.\n\nKey Terms:\n✅ SEO Checklist 2021\n✅ Competitor Analysis\n✅ Keyword Research\n✅ Content Writing\n✅ On-Page SEO\n✅ Technical SEO\n✅ Off-Page SEO\n✅ Complete SEO Audit & Analysis\n✅ Social Media Marketing\n✅ Youtube Marketing",
     category: "Scope",
   },
   {
     id: "ranking-guarantee",
     question: "Do you give any guarantees to customers?",
     answer:
-      "We provide financial guarantees for achieving the Results that we forecast in the contract. If we do not fulfill the stated forecast, we will Work For Free Until We Reach The Top Page in Google. time to Rank in Google Top.",
+      "We provide financial guarantees for achieving the Results that we forecast in the contract. If we do not fulfill the stated forecast, we will Work For Free Until We Reach The Top Page in Google.",
     category: "Guarantee",
   },
   {

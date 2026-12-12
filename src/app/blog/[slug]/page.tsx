@@ -62,7 +62,7 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${decodeEntities(post.title)} | Bulbul Bahar Blog`,
+    title: decodeEntities(post.title),
     description: decodeEntities(post.excerpt),
     alternates: {
       canonical: `/blog/${encodeURI(post.slug)}`,

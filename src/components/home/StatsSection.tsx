@@ -17,7 +17,7 @@ const stats = [
   { value: "250+", label: "Happy Clients" },
   { value: "300+", label: "Project Completed" },
   { value: "24/7", label: "Support online" },
-  { value: "1000+", label: "Successfull Students" },
+  { value: "1000+", label: "Successful Students" },
 ];
 
 export default function StatsSection() {

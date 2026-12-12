@@ -721,7 +721,7 @@ export const servicesData: Record<string, ServicePageData> = {
             "type": "faqs",
             "items": [
               {
-                "question": "Be Successfull ! Guatanted Google Page #1 ranking",
+                "question": "Be Successful ! Guaranteed Google Page #1 ranking",
                 "answer": "If your website is in the top three results of Google and other various search engines, you are going to attract thousands of new visitors every day. All of it is possible if you are hiring some reliable SEO company in USA or an SEO Expert in USA who utilizes ethical SEO techniques and helps you in building natural backlinks for your websites and Blogs. This truth is very essential as well as critical for your best website SEO campaign.As a Qualified and wise SEO analyst, I can tell the complications of your website and by our natural link building you can see your website on the first page of Google Search Engine; this will not only compensate your website cost but will give you big revenue through the sale of your company products."
               }
             ]
@@ -730,7 +730,7 @@ export const servicesData: Record<string, ServicePageData> = {
             "type": "faqs",
             "items": [
               {
-                "question": "How to proceed SEO Service in USA with Creative NIloy",
+                "question": "How to proceed SEO Service in USA with Creative Niloy",
                 "answer": "Click on Get a Free Quote and tell us what your website is and which keywords you’d like to rank for. We will tell you the turnaround time when your site will be on the first page. If we could not take to the first page then we will make a full refund of the keywords which are not ranked. The turnaround would be from 4 months to 12 months depending on keyword competition and website age. The minimum order should be 5 keywords for one website."
               }
             ]
@@ -1923,8 +1923,8 @@ export const servicesData: Record<string, ServicePageData> = {
         "items": [
           {
             "type": "paragraph",
-            "text": "Nowadays, the website is the digital identity of your business. We do more than just making impressive websites, as one of the best web design companies in Bangladesh. We are producing online momentum that makes you clearly visible in clutter, converting leads. As a web development agency with many years of experience, we ensure that you’ll stand out from the rest. What makes us Profesional to our clients:",
-            "html": "<span style=\"font-weight: 400;\">Nowadays, the website is the digital identity of your business. We do more than just making impressive websites, as one of the best web design companies in Bangladesh. We are producing online momentum that makes you clearly visible in clutter, converting leads. As a web development agency with many years of experience, we ensure that you’ll stand out from the rest. What makes us Profesional to our clients:</span>"
+            "text": "Nowadays, the website is the digital identity of your business. We do more than just making impressive websites, as one of the best web design companies in Bangladesh. We are producing online momentum that makes you clearly visible in clutter, converting leads. As a web development agency with many years of experience, we ensure that you’ll stand out from the rest. What makes us Professional to our clients:",
+            "html": "<span style=\"font-weight: 400;\">Nowadays, the website is the digital identity of your business. We do more than just making impressive websites, as one of the best web design companies in Bangladesh. We are producing online momentum that makes you clearly visible in clutter, converting leads. As a web development agency with many years of experience, we ensure that you’ll stand out from the rest. What makes us Professional to our clients:</span>"
           }
         ]
       },
